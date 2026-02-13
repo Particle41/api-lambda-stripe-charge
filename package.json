@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/node": "^8.10.38",
-    "jest": "^24.8.0",
+    "jest": "^30.2.0",
     "typescript": "^3.2.4"
   }
 }
